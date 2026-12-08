@@ -5,7 +5,6 @@ Android-приложение для курьеров службы доставк
 Учебный проект: расчётная работа по дисциплине «Разработка мобильных приложений». Демонстрационная зона — Нижний Новгород.
 
 <p>
-  <img src="docs/screenshots/login.png" width="160" alt="Вход">
   <img src="docs/screenshots/route.png" width="160" alt="Маршрут">
   <img src="docs/screenshots/orders.png" width="160" alt="Заказы">
   <img src="docs/screenshots/order.png" width="160" alt="Сверка состава">
