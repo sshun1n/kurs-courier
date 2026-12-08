@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">КУРС</string>
+    <string name="logo_lines">КУ\nРС</string>
+
+    <!-- Общие -->
+    <string name="action_back">Назад</string>
+    <string name="status_waiting">Ожидает</string>
+    <string name="status_next">Следующий</string>
+    <string name="status_delivered">Вручён</string>
+    <string name="status_problem">Проблема</string>
+    <string name="in_window">в окне</string>
+    <string name="late_minutes">+%1$d мин</string>
+    <string name="label_window">Окно</string>
+    <string name="label_arrival">Приб.</string>
+    <string name="label_delivered_at">Вручён</string>
+    <string name="label_packages">Мест</string>
+    <string name="label_weight">Вес, кг</string>
+    <string name="unit_km">%1$s км</string>
+    <string name="unit_kg">%1$s кг</string>
+    <string name="unit_rub">%1$s ₽</string>
+    <string name="unit_percent">%1$d %%</string>
+    <string name="delta_plus_minutes">+%1$d мин</string>
+    <string name="delta_minus_minutes">−%1$d мин</string>
+    <string name="delta_plus_km">+%1$s км</string>
+    <string name="delta_minus_km">−%1$s км</string>
+    <string name="delta_zero">без изменений</string>
+
+    <!-- Вкладки -->
+    <string name="tab_route">Маршрут</string>
+    <string name="tab_orders">Заказы</string>
+    <string name="tab_shift">Смена</string>
+
+    <!-- Вход -->
+    <string name="login_tagline">Приложение курьера.</string>
+    <string name="login_staff_only">Только для сотрудников.</string>
+    <string name="login_number">Табельный номер</string>
+    <string name="login_pin">PIN-код</string>
+    <string name="login_start">Начать смену</string>
+    <string name="login_footer">Сервер заказов: kurs.sshunin.ru</string>
+    <string name="login_checking">Проверяем…</string>
+    <string name="login_error_credentials">Неверный табельный номер или PIN</string>
+    <string name="login_error_attempts">Слишком много попыток. Подождите 10 минут</string>
+    <string name="login_error_network">Сервер не отвечает. Проверьте интернет и попробуйте ещё раз</string>
+
+    <!-- Карта и маршрут -->
+    <string name="map_online">На линии</string>
+    <string name="map_offline">Нет связи с сервером</string>
+    <string name="map_session_expired">Сессия истекла · войдите заново</string>
+    <string name="map_synced">синхр. %1$d с</string>
+    <string name="map_traffic">Пробки %1$d б.</string>
+    <string name="map_zoom_in">Приблизить</string>
+    <string name="map_zoom_out">Отдалить</string>
+    <string name="map_fit">Показать весь маршрут</string>
+    <string name="map_routing_offline">Нет связи с маршрутизатором · расчёт примерный</string>
+    <string name="map_outside_city">Вы не в зоне «%1$s» · маршрут от склада</string>
+    <string name="navigator_missing">На телефоне нет навигатора или карт</string>
+    <string name="totals_stops">Точек</string>
+    <string name="totals_km">Км</string>
+    <string name="totals_drive">В пути</string>
+    <string name="totals_finish">Финиш</string>
+    <string name="route_next">Следующая · окно %1$s</string>
+    <string name="route_point_of">Точка %1$d из %2$d · окно %3$s</string>
+    <string name="route_in_minutes">через %1$d мин</string>
+    <string name="route_late_by">опоздание %1$d мин</string>
+    <string name="route_contents">Состав</string>
+    <string name="route_navigator">Навигатор</string>
+    <string name="route_go_here">Ехать сюда</string>
+    <string name="route_order_title">Порядок объезда</string>
+    <string name="route_edit">Изменить</string>
+    <string name="route_waiting_title">Ждём заказы</string>
+    <string name="route_waiting_text">Сервер собирает маршрут на смену</string>
+    <string name="route_done_title">Маршрут пройден</string>
+    <string name="route_done_text">Все заказы вручены. Закройте смену во вкладке «Смена».</string>
+    <string name="route_done_action">К смене</string>
+
+    <!-- Заказы -->
+    <string name="orders_title">Заказы</string>
+    <string name="orders_caption">%1$s · %2$d в работе</string>
+    <string name="orders_new">· новый</string>
+    <string name="orders_empty">Здесь пусто</string>
+    <string name="orders_items">%1$d поз.</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_active">В работе</string>
+    <string name="filter_delivered">Вручены</string>
+    <string name="filter_problems">Проблемы</string>
+
+    <!-- Заказ -->
+    <string name="order_closed">Закрыт</string>
+    <string name="order_point_of">Точка %1$d из %2$d</string>
+    <string name="order_items_title">Состав · сверка</string>
+    <string name="order_sku">арт. %1$s</string>
+    <string name="order_payment_title">Оплата</string>
+    <string name="payment_cash">Наличными при получении</string>
+    <string name="payment_cash_hint">Принять оплату и выдать чек</string>
+    <string name="payment_online">Оплачено онлайн</string>
+    <string name="payment_contract">Безнал по договору</string>
+    <string name="payment_contract_document">УПД</string>
+    <string name="order_contact_title">Получатель</string>
+    <string name="order_call">Позвонить</string>
+    <string name="order_call_unavailable">Звонок через офис появится вместе с сервером</string>
+    <string name="order_swipe">Проведите — заказ вручён</string>
+    <string name="order_swipe_locked">Сначала сверьте состав</string>
+    <string name="order_delivered_at">Вручён в %1$s</string>
+    <string name="order_problem">Сообщить о проблеме</string>
+    <string name="problem_no_answer">Не отвечает</string>
+    <string name="problem_no_access">Нет доступа</string>
+    <string name="problem_mismatch">Расхождение состава</string>
+    <string name="problem_damaged">Повреждение</string>
+
+    <!-- Редактор маршрута -->
+    <string name="editor_title">Редактор маршрута</string>
+    <string name="editor_caption">Перетащите точку за ⋮⋮</string>
+    <string name="editor_reset">Вернуть как было</string>
+    <string name="editor_distance">Пробег</string>
+    <string name="editor_vs_optimal">+%1$d мин к лучшему</string>
+    <string name="editor_optimal">лучший порядок</string>
+    <string name="editor_late_count">%1$d вне окна</string>
+    <string name="editor_all_in_window">все в окне</string>
+    <string name="editor_optimize">Оптимально</string>
+    <string name="editor_apply">Применить</string>
+    <string name="editor_drag">Перетащить</string>
+
+    <!-- Смена -->
+    <string name="shift_title">Смена</string>
+    <string name="shift_number">№ %1$s</string>
+    <string name="shift_on_duty">На смене</string>
+    <string name="shift_delivered">Вручено</string>
+    <string name="shift_distance">Пробег</string>
+    <string name="shift_on_time">Вовремя</string>
+    <string name="shift_cash">Наличные</string>
+    <string name="shift_server">Сервер заказов</string>
+    <string name="shift_server_online">kurs.sshunin.ru, на связи</string>
+    <string name="shift_server_offline">нет связи</string>
+    <string name="shift_location">Геопозиция</string>
+    <string name="shift_location_live">по GPS</string>
+    <string name="shift_location_outside">вне зоны, от склада</string>
+    <string name="shift_location_off">нет доступа</string>
+    <string name="shift_data_source">Карта и адреса</string>
+    <string name="shift_data_source_value">© OpenStreetMap</string>
+    <string name="shift_last_sync">Последние данные</string>
+    <string name="shift_seconds_ago">%1$d с назад</string>
+    <string name="shift_queue">Очередь отправки</string>
+    <string name="shift_close">Закрыть смену</string>
+    <string name="shift_close_confirm">Нажмите ещё раз, чтобы закрыть</string>
+
+    <!-- Системные уведомления -->
+    <string name="channel_orders">Новые заказы</string>
+    <string name="channel_shift">Смена</string>
+    <string name="notify_new_order">Новый заказ %1$s · %2$s</string>
+    <string name="notify_shift_title">Смена идёт</string>
+    <string name="notify_shift_text">Заказы и маршрут обновляются, пока смена открыта</string>
+    <string name="login_permissions_hint">Нужны геопозиция и уведомления: маршрут строится от вас, о новых заказах приходит сообщение</string>
+
+    <!-- Баннер событий -->
+    <string name="banner_new_order">Сервер · новый заказ</string>
+    <string name="banner_new_order_text">Встал в маршрут %1$d-й точкой · +%2$d мин</string>
+    <string name="banner_delivered">Заказ вручён</string>
+    <string name="banner_next">Дальше: %1$s, %2$s</string>
+    <string name="banner_last_point">Это была последняя точка маршрута</string>
+    <string name="banner_route_saved">Маршрут изменён</string>
+    <string name="banner_route_saved_text">Новый порядок объезда применён</string>
+    <string name="banner_finish">Финиш в %1$s</string>
+    <string name="banner_problem">Проблема отмечена</string>
+    <string name="banner_problem_text">Заказ остаётся в маршруте до решения</string>
+</resources>

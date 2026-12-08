@@ -1,0 +1,18 @@
+[
+  {
+    "personnelNumber": "0417",
+    "fullName": "Денис Ковалёв",
+    "initials": "ДК",
+    "vehicle": "Lada Largus",
+    "plate": "А 417 КХ 52",
+    "pinHash": "pbkdf2$120000$wDqcKf6hfW2TkDBwDEBCxw==$/cXKy9Q1l4j4rFxaA+00TyLF4/+ggB24nbeGIpQemTE="
+  },
+  {
+    "personnelNumber": "0418",
+    "fullName": "Мария Соколова",
+    "initials": "МС",
+    "vehicle": "Hyundai Solaris",
+    "plate": "В 418 ОР 52",
+    "pinHash": "pbkdf2$120000$ckXWdyi0+ou6n6qf32M7xA==$S3BoMMBhu6lipZpKQOzzzlnCp7G93YZxQ1Z/nmSzaSQ="
+  }
+]

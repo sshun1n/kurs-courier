@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Чёрное окно до первого кадра Compose, без белой вспышки. -->
+    <style name="Theme.Kurs" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kurs_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

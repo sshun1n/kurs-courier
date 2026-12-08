@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Пиксельная «К» для строки состояния: одноцветная, система сама красит её. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M5,3h3v18h-3z M8,10h3v4h-3z M11,7h3v3h-3z M14,4h3v3h-3z M17,3h3v1h-3z M11,14h3v3h-3z M14,17h3v3h-3z M17,20h3v1h-3z" />
+</vector>
