@@ -66,13 +66,6 @@ Kotlin 2.0 · Jetpack Compose · Material 3 · Coroutines/Flow · MapLibre Nativ
 
 Для развёртывания: `./gradlew :server:installDist`, скопировать `server/build/install/kurs-server` на сервер и запустить `bin/kurs-server` как службу. Нужна Java 17+. HTTPS обеспечивает обратный прокси.
 
-### Тестовые курьеры
-
-| Табельный номер | PIN |
-|---|---|
-| 0417 | 1234 |
-| 0418 | 5678 |
-
 ## API
 
 | Метод | Назначение |
